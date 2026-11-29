@@ -19,6 +19,12 @@ contextBridge.exposeInMainWorld('electronAPI', {
     remove:id=>ipcRenderer.invoke('recentFiles:remove',id),
     clear:()=>ipcRenderer.invoke('recentFiles:clear')
   },
+  cadExport: {
+    getStatus: () => ipcRenderer.invoke('cadExport:getStatus'),
+    chooseConverter: () => ipcRenderer.invoke('cadExport:chooseConverter'),
+    setConverterPath: converterPath => ipcRenderer.invoke('cadExport:setConverterPath', converterPath),
+    convertDxfToDwg: payload => ipcRenderer.invoke('cadExport:convertDxfToDwg', payload)
+  },
   openFile: () => ipcRenderer.invoke('dialog:openFile'),
   saveFile: (options) => ipcRenderer.invoke('dialog:saveFile', options),
   onMenuAction: (channel, callback) => {

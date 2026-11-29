@@ -153,6 +153,28 @@ export class PdfExporter {
       }
       if(page.pageType==='cover')this.renderCoverPage(doc,page,project,pageWidthMm,pageHeightMm,options.colorMode,totalSheetsCount);
 
+      // Render CAD Vector Underlay (DXF / DWG)
+      if (page.cadUnderlay?.visible && page.cadUnderlay.graphics.length) {
+        const visibleLayers = new Set(page.cadUnderlay.layers.filter(l => l.visible).map(l => l.name));
+        const underlayPrimitives = page.cadUnderlay.graphics
+          .filter(item => !page.cadUnderlay!.layers.length || visibleLayers.has(item.layer))
+          .map(item => item.drawing);
+        if (underlayPrimitives.length) {
+          const uScale = page.cadUnderlay.scale > 0 ? page.cadUnderlay.scale : 1;
+          const sx = (pageWidthMm / page.plotFrame.width) * uScale;
+          const sy = (pageHeightMm / page.plotFrame.height) * uScale;
+          renderPdfGraphics(
+            doc,
+            underlayPrimitives,
+            sx,
+            sy,
+            options.colorMode,
+            page.cadUnderlay.offsetX / uScale,
+            page.cadUnderlay.offsetY / uScale
+          );
+        }
+      }
+
       // Render Floor Plan (Walls, Openings, Blueprint Background, Installation Wires)
       if (page.floorPlan) {
         this.renderFloorPlan(doc, page, pageWidthMm, pageHeightMm, options.colorMode);

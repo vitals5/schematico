@@ -7,8 +7,11 @@ const fs = require('fs');
 const { migrateMacroSettings } = require('./settings-migration.cjs');
 const { createMacroLibrary } = require('./macro-library.cjs');
 const {createRecentFiles}=require('./recent-files.cjs');
+const { createCadExportStore } = require('./cad-export.cjs');
 let recentStore;
+let cadExportStore;
 const recentFiles=()=>recentStore??=createRecentFiles(path.join(app.getPath('userData'),'recent-files.json'));
+const cadExport=()=>cadExportStore??=createCadExportStore(path.join(app.getPath('userData'),'cad-export-settings.json'));
 const macroLibrary = () => createMacroLibrary(path.join(app.getPath('userData'), 'macro-library.json'));
 const brandIcon = path.join(__dirname, app.isPackaged
   ? '../dist/branding/icon-256.png' : '../public/branding/icon-256.png');
@@ -130,6 +133,27 @@ ipcMain.handle('macroLibrary:chooseFolder', async () => {
 });
 ipcMain.handle('macroLibrary:list', () => macroLibrary().list());
 ipcMain.handle('macroLibrary:read', (_event, relativePath) => macroLibrary().read(relativePath));
+
+ipcMain.handle('cadExport:getStatus', event => {
+  if (!mainWindow || event.sender !== mainWindow.webContents) throw new Error('Invalid sender');
+  return cadExport().getStatus();
+});
+ipcMain.handle('cadExport:setConverterPath', (event, converterPath) => {
+  if (!mainWindow || event.sender !== mainWindow.webContents) throw new Error('Invalid sender');
+  return cadExport().setConverterPath(converterPath);
+});
+ipcMain.handle('cadExport:chooseConverter', async event => {
+  if (!mainWindow || event.sender !== mainWindow.webContents) throw new Error('Invalid sender');
+  const { canceled, filePaths } = await dialog.showOpenDialog(mainWindow, {
+    title: 'ODA File Converter oder dxf2dwg auswählen',
+    properties: ['openFile']
+  });
+  return canceled || !filePaths.length ? null : cadExport().setConverterPath(filePaths[0]);
+});
+ipcMain.handle('cadExport:convertDxfToDwg', (event, payload) => {
+  if (!mainWindow || event.sender !== mainWindow.webContents) throw new Error('Invalid sender');
+  return cadExport().convertDxfToDwg(payload);
+});
 
 app.whenReady().then(() => {
   if (process.platform === 'win32') app.setAppUserModelId('de.schematico.cae');

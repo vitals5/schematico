@@ -31,6 +31,7 @@ import {
 import { cabinetLibraryPreview } from "./CabinetDeviceFace";
 import { getUiLanguage } from "../i18n";
 import { cabinetSvg, cabinetPdf } from "./CabinetDrawing";
+import { exportCabinetToDxf } from "../export/DxfExporter";
 import { finishEngineeringDialog } from "./EngineeringDialog";
 import { bindArticleModalKeys, focusArticleModal } from "./ArticleModal";
 import { articleError, downloadArticleFile } from "./ArticleCatalogDialog";
@@ -396,7 +397,7 @@ export class CabinetLayoutDialog {
       )
       .join(
         "",
-      )}${!cabinetLayouts(this.source).some((b) => b.id === l.id) ? `<option selected value="${esc(l.id)}">${esc(l.name)} *</option>` : ""}</select></label><button class="btn" data-new>${t("cabinetNew")}</button><button class="btn" data-meter-open>${tr("Zählerschrankvorlagen", "Meter cabinet templates")}</button><button class="btn" data-reload>${t("cabinetReload")}</button><button class="btn" data-undo ${this.past.length ? "" : "disabled"}>${t("cabinetUndo")}</button><button class="btn" data-redo ${this.future.length ? "" : "disabled"}>${t("cabinetRedo")}</button><button class="btn" data-pdf ${errors.length ? "disabled" : ""}>PDF</button><button class="btn" data-svg ${errors.length ? "disabled" : ""}>SVG</button></div><div class="cb-layout"><aside class="cb-tools">${this.meterTemplatePanel()}<details class="cb-board-settings" data-board-settings ${this.plateExpanded ? "open" : ""}><summary>${t("cabinetBoard")} · ${l.widthMm} × ${l.heightMm} mm</summary><label>${t("cabinetName")}<input class="form-input" data-board="name" value="${esc(l.name)}" maxlength="120"></label><div class="cb-fields">${[
+      )}${!cabinetLayouts(this.source).some((b) => b.id === l.id) ? `<option selected value="${esc(l.id)}">${esc(l.name)} *</option>` : ""}</select></label><button class="btn" data-new>${t("cabinetNew")}</button><button class="btn" data-meter-open>${tr("Zählerschrankvorlagen", "Meter cabinet templates")}</button><button class="btn" data-reload>${t("cabinetReload")}</button><button class="btn" data-undo ${this.past.length ? "" : "disabled"}>${t("cabinetUndo")}</button><button class="btn" data-redo ${this.future.length ? "" : "disabled"}>${t("cabinetRedo")}</button><button class="btn" data-pdf ${errors.length ? "disabled" : ""}>PDF</button><button class="btn" data-svg ${errors.length ? "disabled" : ""}>SVG</button><button class="btn" data-dxf ${errors.length ? "disabled" : ""}>DXF</button></div><div class="cb-layout"><aside class="cb-tools">${this.meterTemplatePanel()}<details class="cb-board-settings" data-board-settings ${this.plateExpanded ? "open" : ""}><summary>${t("cabinetBoard")} · ${l.widthMm} × ${l.heightMm} mm</summary><label>${t("cabinetName")}<input class="form-input" data-board="name" value="${esc(l.name)}" maxlength="120"></label><div class="cb-fields">${[
       ["widthMm", t("cabinetWidth")],
       ["heightMm", t("cabinetHeight")],
       ["marginMm", t("cabinetMargin")],
@@ -807,6 +808,15 @@ export class CabinetLayoutDialog {
           cabinetSvg(l, labels, "", [], false),
           "schematico-cabinet.svg",
           "image/svg+xml",
+        );
+      });
+    q("[data-dxf]").onclick = () =>
+      safe(() => {
+        new CabinetLayoutEdit(this.source, l).apply(this.getProject());
+        downloadArticleFile(
+          exportCabinetToDxf(l, "color"),
+          "schematico-cabinet.dxf",
+          "application/dxf",
         );
       });
     this.bindDrag();

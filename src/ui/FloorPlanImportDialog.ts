@@ -14,6 +14,7 @@ export interface FloorPlanImportDialogCallbacks {
   onOpenSettings?: () => void;
   onImportFloorPlanPage?: () => void;
   onImportFloorPlanPageFromFile?: (file: File) => Promise<void>;
+  onOpenCadImport?: () => void;
 }
 
 export class FloorPlanImportDialog {
@@ -92,6 +93,12 @@ export class FloorPlanImportDialog {
               <span>📥</span>
               <span>${t('btnImportFloorPlanJson')}</span>
             </button>
+            ${this.callbacks.onOpenCadImport ? `
+              <button type="button" id="fpi-btn-import-cad" class="btn" style="width:100%;padding:8px 12px;font-size:12px;font-weight:600;background:#1e3a5f;border:1px solid #3b82f6;color:#e0f2fe;border-radius:4px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s;">
+                <span>📐</span>
+                <span>${getUiLanguage() === 'de' ? 'CAD-Grundriss direkt importieren (DXF / DWG)…' : 'Import CAD floor plan directly (DXF / DWG)…'}</span>
+              </button>
+            ` : ''}
 
             <div class="fpi-field">
               <label for="fpi-hint">${t('floorPlanHintLabel')}</label>
@@ -304,6 +311,12 @@ export class FloorPlanImportDialog {
     modal.querySelector('#fpi-btn-import-json')?.addEventListener('click', (e) => {
       e.stopPropagation();
       jsonFileInput?.click();
+    });
+
+    modal.querySelector('#fpi-btn-import-cad')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      modal.remove();
+      this.callbacks.onOpenCadImport?.();
     });
 
     jsonFileInput?.addEventListener('change', () => {

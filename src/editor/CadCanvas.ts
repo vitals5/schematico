@@ -21,6 +21,7 @@ import { wirePolyline, wirePinDirection, moveWireSegment } from '../model/WireRo
 import { connectionCutouts, connectionGraphicWires, isConnectionGraphic, supersededConnectionGraphics, visibleWireSegments } from '../model/ConnectionGraphics';
 import { assignMainCatalogArticle, type EditorArticle } from '../model/EditorArticles';
 import { drawingToSvg, escapeSvg, uprightSymbolSvg } from '../model/ImportedDrawing';
+import { cadUnderlayToSvg } from '../export/VectorScene';
 import { Project, Page, PlacedComponent, Wire, CableDefinition, PageImage, PageBox, PageText, WallSegment, WallOpening } from '../model/types';
 import { getSymbolById, getSymbolForComponent, getDrawingUnitsPerMm } from '../model/symbols';
 import { referenceTargets, referenceMarkup, ReferenceTarget } from '../model/CrossReferenceNavigation';
@@ -2673,6 +2674,9 @@ export class CadCanvas {
         <!-- DIN A3 Normblatt Plot Frame -->
         ${this.renderPlotFrame(pageWidth, pageHeight)}
         ${coverPageSvg(this.activePage, this.project)}
+
+        <!-- Imported CAD Vector Underlay (DXF / DWG) -->
+        ${this.activePage.cadUnderlay?.visible ? `<g id="cadUnderlayLayer" pointer-events="none">${cadUnderlayToSvg(this.activePage.cadUnderlay)}</g>` : ''}
 
         <!-- Architectural Floor Plan Layer (Walls, Windows, Doors, Rooms, Curved Wires) -->
         ${this.activePage.floorPlan ? `<g id="floorPlanLayer">${floorPlanToSvg(this.activePage.floorPlan, { showBackground: true, showRooms: true, showRoomLabels: this.activePage.floorPlan.showRoomLabels !== false, showWalls: true, showOpenings: true, showWires: true, components: this.activePage.components, selectedWallId: this.selectedWallId, selectedOpeningId: this.selectedOpeningId, interactive: this.floorPlanEditMode || this.isCalibratingWall })}</g>` : ''}

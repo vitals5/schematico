@@ -408,6 +408,34 @@ export interface ElementGroup {
   articleAssignment?: { mode: 'manual'; items: AssignedArticle[] };
 }
 
+export interface CadUnderlayLayer {
+  name: string;
+  color: string;
+  visible: boolean;
+  entityCount: number;
+}
+
+export interface CadUnderlayPrimitive {
+  layer: string;
+  drawing: DrawingPrimitive;
+}
+
+export interface CadUnderlayData {
+  sourceName: string;
+  sourceFormat: 'dxf' | 'dwg';
+  unit: string;
+  mmPerUnit: number;
+  scale: number;
+  offsetX: number;
+  offsetY: number;
+  opacity: number;
+  visible: boolean;
+  locked: boolean;
+  layers: CadUnderlayLayer[];
+  graphics: CadUnderlayPrimitive[];
+  diagnostics?: string[];
+}
+
 export interface Page {
   layoutConstraints?: import('../layout/types').LayoutConstraints;
   nativeData?: import('./NativeMacroData').NativeMacroData;
@@ -435,6 +463,7 @@ export interface Page {
     graphics: DrawingPrimitive[];
     diagnostics: string[];
   };
+  cadUnderlay?: CadUnderlayData;
   plotFrame: {
     type: 'DIN_A3_LANDSCAPE';
     width: number;              // drawing units (physical mm via Project.drawingUnitsPerMm)

@@ -67,6 +67,8 @@ import { PackageHandler, PackageInspectionResult } from '../packages/PackageHand
 import { TerminalDiagramGenerator } from '../reports/TerminalDiagram';
 import { PartsListGenerator,partQuantityLabel } from '../reports/PartsList';
 import { PdfExportDialog } from './PdfExportDialog';
+import { CadExportDialog } from './CadExportDialog';
+import { CadImportDialog } from './CadImportDialog';
 import { MobileConnectDialog } from './MobileConnectDialog';
 import { PropertiesDialog } from './PropertiesDialog';
 import { SymbolSelectionDialog } from './SymbolSelectionDialog';
@@ -1303,7 +1305,7 @@ export class App {
         closeAllMenus();
         if(this.cabinetEditor&&/^menu(Cut|Copy|Paste|Duplicate|Delete|Rotate|Group|Ungroup)$/.test(id))return;
         if(this.cabinetEditor && /^(menuInsert|menuWire$|menuCut$|menuCopy$|menuPaste$|menuDuplicate$|menuDelete$|menuRotate$|menuGroup$|menuUngroup$|menuNewPage$|menuDeletePage$|menuNewCoverPage$)/.test(id)){if(!this.cabinetEditor.closeWorkspace())return;}
-        if(this.cabinetEditor && (id==='menuExportPdf')&&!this.cabinetEditor.commitPending())return;
+        if(this.cabinetEditor && (id==='menuExportPdf'||id==='menuExportCad')&&!this.cabinetEditor.commitPending())return;
         action();
       });
     };
@@ -1369,6 +1371,8 @@ export class App {
     bindMenuOpt('menuSave', () => void this.saveProjectJson(false));
     bindMenuOpt('menuSaveAs', () => void this.saveProjectJson(true));
     bindMenuOpt('menuExportPdf', () => new PdfExportDialog(this.project, this.project.activePageId).show());
+    bindMenuOpt('menuExportCad', () => void new CadExportDialog(this.project, this.project.activePageId).show());
+    bindMenuOpt('menuImportCad', () => this.openCadImport());
     bindMenuOpt('menuExportZw1', async () => await this.exportZw1());
     bindMenuOpt('menuExportXml', () => void this.exportXml());
     bindMenuOpt('menuExportPageMacro', () => this.exportCurrentPageAsPageMacro());
@@ -2108,8 +2112,44 @@ export class App {
       },
       onOpenSettings: () => this.openSettings(),
       onImportFloorPlanPage: () => this.triggerImportFloorPlanPage(),
-      onImportFloorPlanPageFromFile: (file: File) => this.importFloorPlanPageFromFile(file)
+      onImportFloorPlanPageFromFile: (file: File) => this.importFloorPlanPageFromFile(file),
+      onOpenCadImport: () => this.openCadImport()
     }).show();
+  }
+
+  private openCadImport(initialFile?: File): void {
+    const activePage = this.project.pages.find(p => p.id === this.project.activePageId);
+    new CadImportDialog(this.project, activePage, {
+      onCreatePage: (newPage) => {
+        this.history.record(this.project);
+        this.project.pages.push(newPage);
+        this.project.activePageId = newPage.id;
+        this.updateTotalSheets();
+        this.canvas.setPage(newPage.id);
+        if (newPage.floorPlan) {
+          this.canvas.setFloorPlanEditMode(true);
+        }
+        this.notifyChange();
+        this.updateUI();
+        const status = document.getElementById('statusLeft');
+        if (status) {
+          status.textContent = `CAD-Import abgeschlossen: ${newPage.title} (${newPage.cadUnderlay?.layers.length ?? 0} Layer).`;
+        }
+      },
+      onAttachUnderlayToCurrentPage: (underlay) => {
+        const cur = this.project.pages.find(p => p.id === this.project.activePageId);
+        if (!cur) return;
+        this.history.record(this.project);
+        cur.cadUnderlay = underlay;
+        this.canvas.render();
+        this.notifyChange();
+        this.updateUI();
+        const status = document.getElementById('statusLeft');
+        if (status) {
+          status.textContent = `CAD-Hintergrund "${underlay.sourceName}" (${underlay.layers.length} Layer) auf aktueller Seite eingefügt.`;
+        }
+      }
+    }).show(initialFile);
   }
 
   private addNewPage(): void {
