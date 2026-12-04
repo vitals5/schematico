@@ -3,14 +3,98 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Schematico – Professional Electrical CAE & Architectural Installation CAD</title>
-  <meta name="description" content="Schematico – Open-source electrical CAD for industrial schematics adhering to DIN EN 81346 & IEC 60617, and building installation CAD per DIN EN 60617-11. For Windows, Linux & Web." />
+  <meta name="robots" content="index, follow" />
+  <title>Schematico – Free Open-Source Electrical CAD &amp; CAE</title>
+  <meta name="description" content="Free open-source electrical CAD for schematics (DIN EN 81346 / IEC 60617), floor plans, 2D cabinet layout, PLC/KNX &amp; DXF/DWG/PDF export." />
+  <link rel="canonical" href="https://vitals5.github.io/schematico/landing.html" />
+  <link rel="alternate" hreflang="en" href="https://vitals5.github.io/schematico/landing.html" />
+  <link rel="alternate" hreflang="de" href="https://vitals5.github.io/schematico/landing-de.html" />
+  <link rel="alternate" hreflang="x-default" href="https://vitals5.github.io/schematico/landing.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Schematico" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:title" content="Schematico – Free Open-Source Electrical CAE &amp; Installation CAD" />
+  <meta property="og:description" content="Industrial schematics (DIN EN 81346 / IEC 60617), floor plan installation CAD, 2D cabinet layout, PLC/PROFINET/KNX/Loxone navigator, DXF/DWG &amp; interactive PDF export." />
+  <meta property="og:url" content="https://vitals5.github.io/schematico/landing.html" />
+  <meta property="og:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+  <meta property="og:image:alt" content="Schematico Electrical CAD Editor with Autoconnect and Cross-References" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Schematico – Free Open-Source Electrical CAE &amp; Installation CAD" />
+  <meta name="twitter:description" content="Open-source electrical CAD for schematics, building installations, 2D cabinet layouts, PLC/KNX/Loxone engineering, and DXF/DWG/PDF export." />
+  <meta name="twitter:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Schematico",
+          "applicationCategory": "DesignApplication",
+          "applicationSubCategory": "Electrical CAD / CAE",
+          "operatingSystem": "Web, Windows, Linux",
+          "url": "https://vitals5.github.io/schematico/",
+          "downloadUrl": "https://github.com/vitals5/schematico/releases/latest",
+          "screenshot": "https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png",
+          "license": "https://opensource.org/licenses/MIT",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          },
+          "featureList": [
+            "Industrial circuit schematics with Autoconnect (DIN EN 81346 / IEC 60617)",
+            "Architectural electrical installation floor plans (DIN EN 60617-11)",
+            "PLC hardware rack, fieldbus topology (PROFINET, EtherCAT, PROFIBUS DP, IO-Link, DALI, Modbus) & KNX/Loxone navigator",
+            "2D control cabinet mounting plate layout (1:1 mm)",
+            "DWG/DXF CAD import and native DXF R2000 export",
+            "Interactive vector PDF export with hyperlinks, terminal diagrams, and BOM"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can Schematico be used completely offline without an internet connection?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Core CAD editing runs locally in the Windows, Linux, and Web apps. Desktop packages work completely offline; the Web app runs locally once loaded."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Schematico support DXF and DWG import and export?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Schematico imports ASCII DXF drawings directly and DWG files via its local WebAssembly converter, and exports standard ASCII DXF R2000 files (plus optional binary DWG via desktop converter)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do cross-references work in the exported PDF?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The vector PDF exporter embeds native hyperlinks so clicking any coil, contact, or interruption point jumps straight to the target sheet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What license does Schematico use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Schematico is free, open-source software under the MIT License for personal and commercial use."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <link rel="icon" type="image/x-icon" href="./favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="./branding/icon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./branding/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-dark: #0a0e17;
@@ -734,7 +818,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="./" class="brand-logo">
-        <img src="./branding/schematico-banner-dark.png" alt="Schematico" />
+        <picture><source srcset="./branding/schematico-banner-dark.webp" type="image/webp"><img src="./branding/schematico-banner-dark.png" alt="Schematico" width="760" height="193" decoding="async" /></picture>
       </a>
       <nav class="nav-links">
         <a href="#features">Features</a>
@@ -745,6 +829,7 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="nav-actions">
+        <a href="./landing-de.html" hreflang="de" class="btn btn-secondary btn-sm">DE</a>
         <a href="https://github.com/vitals5/schematico" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
           GitHub
@@ -758,7 +843,7 @@
   <section class="hero">
     <div class="container">
       <div class="hero-logo-box" style="margin-bottom: 28px; text-align: center;">
-        <img src="./branding/schematico-banner-dark.png" alt="Schematico" style="max-width: 520px; width: 88%; height: auto; filter: drop-shadow(0 0 35px rgba(0, 210, 255, 0.45));" />
+        <picture><source srcset="./branding/schematico-banner-dark.webp" type="image/webp"><img src="./branding/schematico-banner-dark.png" alt="Schematico" width="760" height="193" decoding="async" style="max-width: 520px; width: 88%; height: auto; filter: drop-shadow(0 0 35px rgba(0, 210, 255, 0.45));" /></picture>
       </div>
       <div class="hero-badge">
         <span class="pulse"></span>
@@ -814,7 +899,7 @@
         <!-- ======================================================== -->
         <div class="screenshot-stage" id="main-editor-placeholder" style="padding: 0; overflow: hidden; background: #0b0f19;">
           <a href="docs/screenshots/01-schematic-editor.png" target="_blank" title="Click for full-resolution view">
-            <img src="docs/screenshots/01-schematic-editor.png" alt="Schematico Main Editor: Industrial Schematics with Autoconnect" style="width: 100%; height: auto; display: block;" />
+            <picture><source srcset="docs/screenshots/01-schematic-editor.webp" type="image/webp"><img src="docs/screenshots/01-schematic-editor.png" alt="Schematico Main Editor: Industrial Schematics with Autoconnect" width="1024" height="486" fetchpriority="high" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
           </a>
         </div>
       </div>
@@ -918,7 +1003,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #0b0f19;">
               <a href="docs/screenshots/03-cross-references.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/03-cross-references.png" alt="Schematico Interruption Points and Cross-References with Cable Definitions" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/03-cross-references.webp" type="image/webp"><img src="docs/screenshots/03-cross-references.png" alt="Schematico Interruption Points and Cross-References with Cable Definitions" width="1024" height="632" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -951,7 +1036,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #0b0f19;">
               <a href="docs/screenshots/02-installation-plan.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/02-installation-plan.png" alt="Schematico Electrical Installation Plan per DIN EN 60617-11" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/02-installation-plan.webp" type="image/webp"><img src="docs/screenshots/02-installation-plan.png" alt="Schematico Electrical Installation Plan per DIN EN 60617-11" width="1024" height="487" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -984,7 +1069,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #0b0f19;">
               <a href="docs/screenshots/05-macro-library.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/05-macro-library.png" alt="Schematico Macro Library Browser" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/05-macro-library.webp" type="image/webp"><img src="docs/screenshots/05-macro-library.png" alt="Schematico Macro Library Browser" width="693" height="896" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -1017,7 +1102,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #0b0f19;">
               <a href="docs/screenshots/04-properties-inspector.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/04-properties-inspector.png" alt="Schematico Properties Inspector Dialog" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/04-properties-inspector.webp" type="image/webp"><img src="docs/screenshots/04-properties-inspector.png" alt="Schematico Properties Inspector Dialog" width="992" height="804" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -1050,7 +1135,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #ffffff;">
               <a href="docs/screenshots/06-pdf-export-sheet.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/06-pdf-export-sheet.png" alt="Schematico DIN A3 Vector PDF Export" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/06-pdf-export-sheet.webp" type="image/webp"><img src="docs/screenshots/06-pdf-export-sheet.png" alt="Schematico DIN A3 Vector PDF Export" width="1024" height="728" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -1064,7 +1149,7 @@
             <!-- ======================================================== -->
             <div class="screenshot-stage" style="padding: 0; overflow: hidden; background: #0b0f19;">
               <a href="docs/screenshots/07-pdf-export-dialog.png" target="_blank" title="Click for full-resolution view">
-                <img src="docs/screenshots/07-pdf-export-dialog.png" alt="Schematico Smart PDF Export Dialog" style="width: 100%; height: auto; display: block;" />
+                <picture><source srcset="docs/screenshots/07-pdf-export-dialog.webp" type="image/webp"><img src="docs/screenshots/07-pdf-export-dialog.png" alt="Schematico Smart PDF Export Dialog" width="751" height="761" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" /></picture>
               </a>
             </div>
           </div>
@@ -1262,7 +1347,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="brand-logo">
-            <img src="./branding/schematico-banner-dark.png" alt="Schematico" />
+            <picture><source srcset="./branding/schematico-banner-dark.webp" type="image/webp"><img src="./branding/schematico-banner-dark.png" alt="Schematico" width="760" height="193" loading="lazy" decoding="async" /></picture>
           </div>
           <p>
             Modern, intuitive, and standard-compliant CAE &amp; CAD suite for electrical engineering and building installation planning.
@@ -1273,6 +1358,7 @@
           <h4>Software</h4>
           <ul>
             <li><a href="./">Launch Web App</a></li>
+            <li><a href="./landing-de.html" hreflang="de">Deutsche Übersicht</a></li>
             <li><a href="https://github.com/vitals5/schematico/releases/latest" target="_blank" rel="noopener">Windows Download</a></li>
             <li><a href="https://github.com/vitals5/schematico/releases/latest" target="_blank" rel="noopener">Linux Download (AppImage / .deb)</a></li>
             <li><a href="https://github.com/vitals5/schematico/releases" target="_blank" rel="noopener">Release Notes</a></li>
@@ -1296,6 +1382,7 @@
             <li><a href="https://github.com/vitals5/schematico/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></li>
             <li><a href="https://github.com/vitals5/schematico/issues" target="_blank" rel="noopener">Report an Issue</a></li>
             <li><a href="https://github.com/vitals5/schematico/discussions" target="_blank" rel="noopener">Community &amp; Feedback</a></li>
+            <li><a href="./datenschutz-kontakt.html">Privacy, License &amp; Contact</a></li>
           </ul>
         </div>
       </div>

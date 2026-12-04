@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Elektro-Installationsplan im Grundriss zeichnen | Schematico</title>
+  <meta name="description" content="Gebäude-Installationspläne nach DIN EN 60617-11 im Browser zeichnen: Grundriss als PDF/DWG/DXF importieren, Wände erkennen &amp; Bogenleitungen verlegen." />
+  <link rel="canonical" href="https://vitals5.github.io/schematico/installationsplan-grundriss.html" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./branding/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./branding/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./seo-pages.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Schematico" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="Elektro-Installationsplan im Grundriss zeichnen | Schematico" />
+  <meta property="og:description" content="Steckdosen, Schalter, Leuchten, KNX-Sensoren und Stromkreise direkt auf Architektur-Grundrissen nach DIN EN 60617-11 planen." />
+  <meta property="og:url" content="https://vitals5.github.io/schematico/installationsplan-grundriss.html" />
+  <meta property="og:image" content="https://vitals5.github.io/schematico/docs/screenshots/02-installation-plan.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://vitals5.github.io/schematico/docs/screenshots/02-installation-plan.png" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Schematico Übersicht", "item": "https://vitals5.github.io/schematico/landing-de.html"},
+            {"@type": "ListItem", "position": 2, "name": "Elektro-Installationsplan", "item": "https://vitals5.github.io/schematico/installationsplan-grundriss.html"}
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Welche Grundriss-Formate kann ich für den Installationsplan importieren?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sie können Bauzeichnungen als PDF, Bild (PNG/JPG) oder CAD-Zeichnung (DXF direkt, DWG über den integrierten lokalen Konverter) importieren und auf Maßstab kalibrieren."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Lässt sich der fertige Installationsplan im Maßstab 1:1 wieder an den Architekten zurückgeben?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Der CAD-Export unterstützt neben dem DIN-A3/A4-Blattmaßstab einen echten 1:1 Bau-Millimeter-Export im Format ASCII-DXF R2000 mit getrennten Layern."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="seo-header">
+    <div class="container nav">
+      <a class="brand" href="./landing-de.html">
+        <img src="./branding/icon-64.png" alt="Schematico Logo" width="34" height="34" />
+        <span>Schematico</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="./stromlaufplan-software.html">Stromlaufplan</a>
+        <a href="./installationsplan-grundriss.html" aria-current="page">Installation</a>
+        <a href="./schaltschrankbau-2d.html">Schaltschrankbau</a>
+        <a href="./sps-bus-knx-planer.html">SPS &amp; Bus</a>
+        <a href="./dwg-dxf-cad-austausch.html">DXF / DWG</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="./landing-de.html">Übersicht</a>
+        <a class="btn btn-primary btn-sm" href="./">Web-App starten</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./landing-de.html">Startseite</a> <span>/</span> <span>Installationsplan im Grundriss</span>
+      </nav>
+    </div>
+
+    <section class="hero hero-left">
+      <div class="container">
+        <span class="badge">DIN EN 60617-11 · Maßstab 1:50 / 1:100 · DXF/DWG-Vektoren</span>
+        <h1>Elektro-Installationsplan direkt im Grundriss zeichnen</h1>
+        <p class="lead">
+          Importieren Sie Baupläne als DXF, DWG, PDF oder Foto, lassen Sie Wände automatisch erkennen, platzieren Sie Steckdosen, Schalter, Leuchten und Verteiler mit magnetischer Wandausrichtung und exportieren Sie druckfertige PDFs oder 1:1-DXF-Dateien.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./">🏠 Installationsplan im Browser starten</a>
+          <a class="btn" href="./dwg-dxf-cad-austausch.html">DWG/DXF-Import ansehen →</a>
+        </div>
+        <div class="hero-shot">
+          <picture>
+            <source srcset="./docs/screenshots/02-installation-plan.webp" type="image/webp" />
+            <img src="./docs/screenshots/02-installation-plan.png" alt="Elektro-Installationsplan mit Steckdosen, Schaltern, Bogenleitungen und automatischer Legende in Schematico" width="1024" height="487" fetchpriority="high" decoding="async" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <h2>In 4 Schritten vom Architektengrundriss zum fertigen Elektroplan</h2>
+        <ol class="steps-list">
+          <li>
+            <h3>Grundriss laden &amp; kalibrieren</h3>
+            <p>Importieren Sie DXF/DWG-Vektorlayer inkl. automatischer Wand-Erkennung oder laden Sie ein PDF/Foto mit Zwei-Punkt-Referenzkalibrierung (z. B. 1:50 oder 1:100).</p>
+          </li>
+          <li>
+            <h3>Wände, Türen &amp; Räume anlegen</h3>
+            <p>Parallele CAD-Wandlinien werden auf Wunsch in magnetische <code>WallSegment</code>-Objekte gewandelt; Räume und Tür-/Fensteröffnungen sind frei editierbar.</p>
+          </li>
+          <li>
+            <h3>Installationssymbole magnetisch setzen</h3>
+            <p>Steckdosen, Lichtauslässe, Bewegungsmelder, Netzwerkdosen und E-Mobility-Symbole richten sich automatisch im passenden Winkel an der Wandaußenseite aus.</p>
+          </li>
+          <li>
+            <h3>Bogenleitungen, Stromkreise &amp; Legende</h3>
+            <p>Ordnen Sie Bogenleitungen (<code>NYM-J 3×1,5</code>) Sicherungsabgängen (<code>-F1</code>) farblich zu. Die konfigurierbare Symbollegende zählt alle Betriebsmittel automatisch.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Typische Fragen aus der Gebäudetechnik</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Wie genau funktioniert das magnetische Einrasten an Wänden?</summary>
+            <p>Beim Bewegen eines Installationssymbols berechnet Schematico den nächsten Wandabschnitt und richtet das Symbol im 90°-Raster passend zur Außenseite aus – inklusive gestaffelter Reihen bei dicht gesetzten Kombinationen.</p>
+          </details>
+          <details>
+            <summary>Kann ich die Elektroinstallation anschließend im Verteiler weiterplanen?</summary>
+            <p>Ja. Dieselbe Projektdatei verwaltet parallel den <a class="inline-link" href="./stromlaufplan-software.html">Stromlaufplan</a> des Zähler-/Unterverteilers, den <a class="inline-link" href="./schaltschrankbau-2d.html">2D-Schaltschrankaufbau</a> sowie den <a class="inline-link" href="./sps-bus-knx-planer.html">KNX- und Loxone-Bus</a>.</p>
+          </details>
+        </div>
+
+        <div class="related-strip" style="margin-top:28px">
+          <a class="topic-pill" href="./dwg-dxf-cad-austausch.html">DWG/DXF-Grundriss importieren →</a>
+          <a class="topic-pill" href="./sps-bus-knx-planer.html">KNX &amp; Loxone planen →</a>
+          <a class="topic-pill" href="./stromlaufplan-software.html">Stromlaufplan zeichnen →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="seo-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Schematico • Open-Source Elektro-CAD (MIT-Lizenz)</span>
+      <div class="nav-links">
+        <a href="./landing-de.html">Übersicht</a>
+        <a href="./datenschutz-kontakt.html">Datenschutz, Lizenz &amp; Kontakt</a>
+        <a href="./landing.html" hreflang="en">English</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

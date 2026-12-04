@@ -17,6 +17,13 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         landing: resolve(__dirname, 'landing.html'),
+        landingDe: resolve(__dirname, 'landing-de.html'),
+        stromlaufplan: resolve(__dirname, 'stromlaufplan-software.html'),
+        installationsplan: resolve(__dirname, 'installationsplan-grundriss.html'),
+        schaltschrankbau: resolve(__dirname, 'schaltschrankbau-2d.html'),
+        spsBusKnx: resolve(__dirname, 'sps-bus-knx-planer.html'),
+        dwgDxfCad: resolve(__dirname, 'dwg-dxf-cad-austausch.html'),
+        datenschutzKontakt: resolve(__dirname, 'datenschutz-kontakt.html'),
         catalogSubmission: resolve(__dirname, 'catalog-submit.html'),
       },
     },

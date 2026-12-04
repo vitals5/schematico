@@ -2,21 +2,82 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="theme-color" content="#12161f" />
-    <meta name="description" content="Schematico – Stromlaufpläne für Windows, Linux und Web erstellen und bearbeiten." />
+    <meta name="robots" content="index, follow" />
+    <title>Schematico – Kostenloses Elektro-CAD im Browser</title>
+    <meta name="description" content="Kostenloses Open-Source-Elektro-CAD für Stromlaufpläne (DIN EN 81346 / IEC 60617), Grundriss-Installation, 2D-Schaltschrank, SPS/KNX &amp; DXF/DWG/PDF-Export." />
     <meta name="apple-mobile-web-app-title" content="Schematico" />
-    <title>Schematico – Stromlaufpläne</title>
+    <link rel="canonical" href="https://vitals5.github.io/schematico/" />
     <link rel="manifest" href="./manifest.json" />
     <link rel="icon" type="image/x-icon" href="./favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="./branding/icon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./branding/icon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./branding/apple-touch-icon.png" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Schematico" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Schematico – Open-Source Elektro-CAD &amp; Stromlaufplan-Editor" />
+    <meta property="og:description" content="Stromlaufpläne nach DIN EN 81346 &amp; IEC 60617, Grundriss-Installationspläne, 2D-Schaltschrankaufbau, SPS/Bus-Planer (PROFINET, KNX, Loxone) und DXF/DWG/PDF-Export direkt im Browser." />
+    <meta property="og:url" content="https://vitals5.github.io/schematico/" />
+    <meta property="og:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+    <meta property="og:image:alt" content="Schematico Elektro-CAD Haupteditor mit Stromlaufplan und Autoconnect" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Schematico – Open-Source Elektro-CAD &amp; Stromlaufplan-Editor" />
+    <meta name="twitter:description" content="Kostenloses Elektro-CAD für Stromlaufpläne, Installationspläne, 2D-Schaltschrankaufbau, SPS/KNX-Planung und DXF/DWG/PDF-Export." />
+    <meta name="twitter:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+
+    <!-- Structured Data (Schema.org SoftwareApplication) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Schematico",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "Electrical CAD / CAE",
+        "operatingSystem": "Web, Windows, Linux",
+        "url": "https://vitals5.github.io/schematico/",
+        "downloadUrl": "https://github.com/vitals5/schematico/releases/latest",
+        "softwareHelp": "https://vitals5.github.io/schematico/landing-de.html",
+        "screenshot": "https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "description": "Kostenloses Open-Source-Elektro-CAD für Stromlaufpläne nach DIN EN 81346 & IEC 60617, Gebäudeinstallation nach DIN EN 60617-11, 2D-Schaltschrankaufbau, SPS-/Bus-Planung (PROFINET, EtherCAT, KNX, Loxone) sowie DXF/DWG- und Vektor-PDF-Export."
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>
+    <noscript>
+      <main style="max-width:780px;margin:40px auto;padding:24px;font-family:system-ui,sans-serif;color:#e2edf8;background:#12161f;border-radius:10px;line-height:1.6">
+        <h1>Schematico – Open-Source Elektro-CAD &amp; Stromlaufplan-Editor</h1>
+        <p>Schematico ist eine kostenlose Web- und Desktop-Anwendung (Windows &amp; Linux) für industrielle Stromlaufpläne nach DIN EN 81346 &amp; IEC 60617, Gebäude-Installationspläne nach DIN EN 60617-11, 2D-Schaltschrankaufbau, SPS-/Feldbus- und KNX/Loxone-Planung sowie DXF/DWG- und Vektor-PDF-Export.</p>
+        <p>Bitte aktivieren Sie JavaScript, um den interaktiven CAD-Editor zu starten, oder entdecken Sie unsere Anleitungen und Fachseiten:</p>
+        <ul>
+          <li><a href="./landing-de.html" style="color:#63b3ed">Produktübersicht (Deutsch)</a></li>
+          <li><a href="./stromlaufplan-software.html" style="color:#63b3ed">Stromlaufplan-Software nach DIN EN 81346 &amp; IEC 60617</a></li>
+          <li><a href="./installationsplan-grundriss.html" style="color:#63b3ed">Elektro-Installationsplan im Grundriss (DIN EN 60617-11)</a></li>
+          <li><a href="./schaltschrankbau-2d.html" style="color:#63b3ed">2D-Schaltschrankaufbau &amp; Montageplatte planen</a></li>
+          <li><a href="./sps-bus-knx-planer.html" style="color:#63b3ed">SPS-, Feldbus- &amp; KNX/Loxone-Planer (PROFINET, IO-Link, DALI)</a></li>
+          <li><a href="./dwg-dxf-cad-austausch.html" style="color:#63b3ed">DWG &amp; DXF Import und Export im Elektro-CAD</a></li>
+          <li><a href="./landing.html" style="color:#63b3ed">Product Overview (English)</a></li>
+          <li><a href="./datenschutz-kontakt.html" style="color:#63b3ed">Datenschutz, Lizenz &amp; Kontakt</a></li>
+          <li><a href="https://github.com/vitals5/schematico/releases/latest" style="color:#63b3ed">Windows &amp; Linux Downloads (GitHub Releases)</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

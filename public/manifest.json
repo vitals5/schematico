@@ -1,7 +1,9 @@
 {
-  "name": "Schematico",
+  "name": "Schematico – Elektro-CAD & Stromlaufpläne",
   "short_name": "Schematico",
-  "description": "Stromlaufpläne bearbeiten, prüfen und als PDF ausgeben",
+  "lang": "de",
+  "description": "Kostenloses Open-Source-Elektro-CAD für Stromlaufpläne (DIN EN 81346 / IEC 60617), Installationspläne, 2D-Schaltschrankaufbau, SPS/KNX-Planung sowie DXF/DWG- und PDF-Export.",
+  "categories": ["productivity", "utilities", "developer"],
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

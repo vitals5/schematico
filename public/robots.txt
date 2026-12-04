@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cad-converter/
+Disallow: /catalog-submit.html
+
+Sitemap: https://vitals5.github.io/schematico/sitemap.xml

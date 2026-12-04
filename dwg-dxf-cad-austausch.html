@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>DWG &amp; DXF Import und Export im Elektro-CAD | Schematico</title>
+  <meta name="description" content="DWG und DXF direkt im Browser öffnen und exportieren: ASCII-DXF R2000 Export mit Layern &amp; Blöcken, 1:1-Grundriss, 2D-Schaltschrank und DWG-Import per WASM." />
+  <link rel="canonical" href="https://vitals5.github.io/schematico/dwg-dxf-cad-austausch.html" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./branding/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./branding/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./seo-pages.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Schematico" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="DWG &amp; DXF Import und Export im Elektro-CAD | Schematico" />
+  <meta property="og:description" content="Verlustfreier CAD-Austausch zwischen Elektroplanung und AutoCAD, BricsCAD, QCAD oder LibreCAD – lokal im Browser und als Desktop-App." />
+  <meta property="og:url" content="https://vitals5.github.io/schematico/dwg-dxf-cad-austausch.html" />
+  <meta property="og:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Schematico Übersicht", "item": "https://vitals5.github.io/schematico/landing-de.html"},
+            {"@type": "ListItem", "position": 2, "name": "DWG & DXF CAD-Austausch", "item": "https://vitals5.github.io/schematico/dwg-dxf-cad-austausch.html"}
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Werden DWG-Dateien bei Schematico auf einen Server hochgeladen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nein. DWG-Dateien werden beim Import zu 100 % lokal in Ihrem Browser über das separate WebAssembly-Konverterfenster verarbeitet – ohne Server-Upload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Welche CAD-Programme öffnen die exportierten DXF-Dateien?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Schematico exportiert standardkonformes ASCII-DXF R2000 (AC1015) in Millimetern mit sauberer Layer- und Block-Struktur, kompatibel mit AutoCAD, BricsCAD, QCAD, LibreCAD, Allplan und DraftSight."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="seo-header">
+    <div class="container nav">
+      <a class="brand" href="./landing-de.html">
+        <img src="./branding/icon-64.png" alt="Schematico Logo" width="34" height="34" />
+        <span>Schematico</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="./stromlaufplan-software.html">Stromlaufplan</a>
+        <a href="./installationsplan-grundriss.html">Installation</a>
+        <a href="./schaltschrankbau-2d.html">Schaltschrankbau</a>
+        <a href="./sps-bus-knx-planer.html">SPS &amp; Bus</a>
+        <a href="./dwg-dxf-cad-austausch.html" aria-current="page">DXF / DWG</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="./landing-de.html">Übersicht</a>
+        <a class="btn btn-primary btn-sm" href="./">Web-App starten</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./landing-de.html">Startseite</a> <span>/</span> <span>DWG &amp; DXF CAD-Austausch</span>
+      </nav>
+    </div>
+
+    <section class="hero hero-left">
+      <div class="container">
+        <span class="badge">ASCII DXF R2000 (AC1015) · DWG-WASM-Import · 1:1 Bau-Millimeter</span>
+        <h1>DWG- &amp; DXF-Import und -Export direkt im Elektro-CAD</h1>
+        <p class="lead">
+          Arbeiten Sie nahtlos mit Architekten, Gebäudetechnikern und Maschinenbauern zusammen: Importieren Sie DXF- und DWG-Zeichnungen mit Layer-Auswahl und exportieren Sie Stromlaufpläne, Grundrisse und 2D-Schaltschränke als strukturierte DXF-R2000-Dateien.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./">📐 CAD-Import / Export im Browser testen</a>
+          <a class="btn" href="./installationsplan-grundriss.html">Als Grundriss nutzen →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <h2>Funktionen im DWG/DXF-Austausch</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>DXF &amp; DWG Import mit Layer-Filter</h3>
+            <p>Liest <code>LINE</code>, <code>LWPOLYLINE</code>, <code>ARC</code>, <code>CIRCLE</code>, <code>ELLIPSE</code>, <code>SPLINE</code>, <code>BLOCK/INSERT</code>, <code>DIMENSION</code> und bereinigten <code>MTEXT</code> inklusive ACI-/TrueColor-Farben.</p>
+          </article>
+          <article class="card">
+            <h3>Automatische Grundriss-Wand-Erkennung</h3>
+            <p>Beim Import als Installationsplan paart Schematico parallele Wandlinien automatisch zu magnetischen Wänden und kalibriert den Maßstab direkt aus <code>$INSUNITS</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Nativer DXF R2000 Export</h3>
+            <p>Erzeugt metrische <code>AC1015</code>-DXFs mit getrennten Layern (<code>SCHEMATICO_RAHMEN</code>, <code>_SCHALTZEICHEN</code>, <code>_LEITUNGEN</code>, <code>_TEXTE</code>, <code>_GRUNDRISS_*</code>, <code>_SCHALTSCHRANK_*</code>).</p>
+          </article>
+          <article class="card">
+            <h3>Echte CAD-Blöcke mit BMK-Attributen</h3>
+            <p>Schaltzeichen lassen sich wahlweise als wiederverwendbare <code>BLOCK</code>/<code>INSERT</code>-Referenzen samt <code>ATTRIB</code> (BMK, Funktion, Artikelnummer, Hersteller) ausgeben.</p>
+          </article>
+          <article class="card">
+            <h3>1:1 Bau-Millimeter &amp; Schaltschränke</h3>
+            <p>Grundrisse werden optional 1:1 in echten Bau-Millimetern für den Architekten-Abgleich exportiert; 2D-Schaltschränke direkt 1:1 für Fertigung und Zuschnitt.</p>
+          </article>
+          <article class="card">
+            <h3>Optionaler Desktop-DWG-Export (Electron)</h3>
+            <p>In der Windows-/Linux-Desktop-App lässt sich ein lokal installierter <strong>ODA File Converter</strong> oder <code>dxf2dwg</code> direkt für binäre <code>.dwg</code>-Dateien (R2000–R2018) einbinden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Häufige Fragen zu DWG &amp; DXF</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Wie funktioniert der DWG-Import ohne Server?</summary>
+            <p>Für DWG-Dateien nutzt Schematico einen eigenständigen, lokal im Browser ausgeführten WebAssembly-Konverter auf Basis von LibreDWG, der Ihre DWG auf Ihrem eigenen Gerät ins Standard-DXF-Format übersetzt.</p>
+          </details>
+          <details>
+            <summary>Kann ich einzelne Schaltzeichen aus einer Hersteller-DWG/DXF übernehmen?</summary>
+            <p>Ja. Neben dem kompletten Seiten- und Grundriss-Import bietet die Artikelverwaltung einen speziellen CAD-Symbol-Import mit Anschlussdefinition und Rasteranpassung.</p>
+          </details>
+        </div>
+
+        <div class="related-strip" style="margin-top:28px">
+          <a class="topic-pill" href="./installationsplan-grundriss.html">Installationsplan im Grundriss →</a>
+          <a class="topic-pill" href="./schaltschrankbau-2d.html">2D-Schaltschrank als DXF →</a>
+          <a class="topic-pill" href="./stromlaufplan-software.html">Stromlaufplan-Software →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="seo-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Schematico • Open-Source Elektro-CAD (MIT-Lizenz)</span>
+      <div class="nav-links">
+        <a href="./landing-de.html">Übersicht</a>
+        <a href="./datenschutz-kontakt.html">Datenschutz, Lizenz &amp; Kontakt</a>
+        <a href="./landing.html" hreflang="en">English</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

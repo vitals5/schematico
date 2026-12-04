@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>SPS-, Feldbus- &amp; KNX/Loxone-Planer (PROFINET) | Schematico</title>
+  <meta name="description" content="SPS-Hardware, Feldbusse (PROFINET, EtherCAT, PROFIBUS DP, IO-Link, DALI, Modbus) sowie KNX &amp; Loxone mit AutomationML &amp; ETS-XML planen – kostenlos." />
+  <link rel="canonical" href="https://vitals5.github.io/schematico/sps-bus-knx-planer.html" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./branding/icon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./branding/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./seo-pages.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Schematico" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="SPS-, Feldbus- &amp; KNX/Loxone-Planer (PROFINET) | Schematico" />
+  <meta property="og:description" content="Grafische SPS-Racks, Adressprüfung (%I/%Q), PROFINET, EtherCAT, IO-Link, DALI, KNX-Gruppenadressen und Loxone Link/Tree/Air im kostenlosen Elektro-CAD." />
+  <meta property="og:url" content="https://vitals5.github.io/schematico/sps-bus-knx-planer.html" />
+  <meta property="og:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://vitals5.github.io/schematico/docs/screenshots/01-schematic-editor.png" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Schematico Übersicht", "item": "https://vitals5.github.io/schematico/landing-de.html"},
+            {"@type": "ListItem", "position": 2, "name": "SPS-, Feldbus- & KNX-Planer", "item": "https://vitals5.github.io/schematico/sps-bus-knx-planer.html"}
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Welche Protokolle prüft der SPS- & Bus-Navigator automatisch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Schematico validiert unter anderem PROFINET, EtherCAT, PROFIBUS DP (0–126), IO-Link (max. 20 m Stichleitung, keine Port-Doppelbelegung), DALI (0–63, max. 300 m), Modbus TCP/RTU, OPC UA, BACnet/IP, KNX TP/IP und Loxone Link/Tree/Air (Teilnehmer- und Längenlimits)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Welche Engineering-Austauschformate werden unterstützt?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der Navigator unterstützt AutomationML (für TIA Portal und SPS-Tools), KNX-ETS-Gruppenadressen-XML (Import & Export), bearbeitbare CSV-Zuordnungslisten sowie PDF-Übersichten."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <header class="seo-header">
+    <div class="container nav">
+      <a class="brand" href="./landing-de.html">
+        <img src="./branding/icon-64.png" alt="Schematico Logo" width="34" height="34" />
+        <span>Schematico</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="./stromlaufplan-software.html">Stromlaufplan</a>
+        <a href="./installationsplan-grundriss.html">Installation</a>
+        <a href="./schaltschrankbau-2d.html">Schaltschrankbau</a>
+        <a href="./sps-bus-knx-planer.html" aria-current="page">SPS &amp; Bus</a>
+        <a href="./dwg-dxf-cad-austausch.html">DXF / DWG</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="./landing-de.html">Übersicht</a>
+        <a class="btn btn-primary btn-sm" href="./">Web-App starten</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./landing-de.html">Startseite</a> <span>/</span> <span>SPS-, Feldbus- &amp; KNX/Loxone-Planer</span>
+      </nav>
+    </div>
+
+    <section class="hero hero-left">
+      <div class="container">
+        <span class="badge">SPS-Racks · PROFINET · EtherCAT · IO-Link · DALI · KNX &amp; Loxone</span>
+        <h1>SPS-, Feldbus- &amp; Gebäudeautomations-Planer direkt im Schaltplan</h1>
+        <p class="lead">
+          Projektieren Sie SPS-Racks mit automatischer E/A-Adressvergabe, verknüpfen Sie Signale mit Schaltplan-Klemmen (3-Leiter), zeichnen Sie Bus-Topologien mit realen Protokollprüfungen und verwalten Sie KNX-Gruppenadressen per ETS-XML.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./">🔌 SPS- &amp; Bus-Navigator im Browser öffnen</a>
+          <a class="btn" href="./stromlaufplan-software.html">Zurück zum Stromlaufplan →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <h2>Drei spezialisierte Arbeitsbereiche unter einer Oberfläche</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>1. SPS &amp; E/A-Hardware (Racks &amp; Karten)</h3>
+            <p>Grafische Hutschienen-Ansicht mit realen CPU-Vorlagen (z. B. S7-1500, S7-1200, Loxone Miniserver), dezentralen ET-Stationen, DI/DO/AI/AO- und Fail-Safe-Modulen (<code>F-DI</code>/<code>F-DQ</code>) sowie kollisionsfreier <code>%I</code>/<code>%Q</code>-Prozessabbild-Prüfung.</p>
+          </article>
+          <article class="card">
+            <h3>2. Feldbus- &amp; Netzwerktopologie</h3>
+            <p>Interaktiver SVG-Topologiegraph mit Port-zu-Port-Verdrahtung und Live-Protokollprüfung für Industrie- und Gebäude-Bussysteme sowie Verknüpfung zu Schaltplan-Betriebsmitteln.</p>
+          </article>
+          <article class="card">
+            <h3>3. Gebäudeautomation &amp; KNX-Router</h3>
+            <p>Dreispaltiger ETS-Workflow mit 3-stufigem Gruppenadressbaum (<code>H/M/U</code>), DPT-Prüfung, Mehrfach-Gruppenzuordnung je Kommunikationsobjekt (K.O.) und ETS-XML-Import/Export.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Reale Protokollregeln &amp; Validierungen im Überblick</h2>
+        <table class="info-table">
+          <thead>
+            <tr>
+              <th>Protokoll / System</th>
+              <th>Adressierung &amp; Ports</th>
+              <th>Automatische Technik-Prüfung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PROFINET / EtherCAT / Modbus TCP</strong></td>
+              <td>Stationsname + IPv4, Switch-Ports <code>X1 P1..P4</code> bzw. <code>IN/OUT</code></td>
+              <td>Eindeutige IPv4 im Netz, keine doppelte Switch-Port-Belegung</td>
+            </tr>
+            <tr>
+              <td><strong>PROFIBUS DP &amp; Modbus RTU</strong></td>
+              <td>Numerisch <code>0–126</code> (DP) / <code>1–247</code> (RTU), Klemme <code>A/B</code></td>
+              <td>Erkennt Zahlenduplikate (z. B. <code>03</code> vs. <code>3</code>) und geschlossene Ringe</td>
+            </tr>
+            <tr>
+              <td><strong>IO-Link (IEC 61131-9)</strong></td>
+              <td>Master <code>Port 1..8</code> Punkt-zu-Punkt</td>
+              <td>Max. <code>20 m</code> Kabellänge je Port, keine Port-Mehrfachbelegung</td>
+            </tr>
+            <tr>
+              <td><strong>DALI (IEC 62386)</strong></td>
+              <td>Kurzadressen <code>0–63</code> auf <code>DA+/DA-</code></td>
+              <td>Max. 64 Teilnehmer, max. <code>300 m</code> Gesamtleitungslänge je Netz, kein Ring</td>
+            </tr>
+            <tr>
+              <td><strong>KNX TP / KNX IP</strong></td>
+              <td>Individuell <code>B.L.T</code>, Gruppenadressen 3-stufig + DPT</td>
+              <td>DPT-Konsistenz zwischen Gruppe &amp; K.O., keine identischen K.O.-Dubletten, ETS-XML</td>
+            </tr>
+            <tr>
+              <td><strong>Loxone Link / Tree / Air</strong></td>
+              <td>Schnittstellenrollen, Tree-Zweige, Air Base</td>
+              <td>Max. <code>30</code> (Link) / <code>50</code> (Tree) / <code>128</code> (Air) Geräte, <code>500 m</code>-Grenze, Air ohne Kabelports</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <h2>Häufige Fragen zum SPS- &amp; Bus-Planer</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Wie verbindet Schematico SPS-Kanäle mit dem Stromlaufplan?</summary>
+            <p>Im Hardware-Inspektor lassen sich für jeden E/A-Kanal bis zu drei Schaltplan-Anschlüsse getrennt zuweisen: <strong>Signal</strong>, <strong>Versorgung (24V)</strong> und <strong>Bezug (GND/COM)</strong> – inkl. direktem Sprung zum Bauteil im Blatt.</p>
+          </details>
+          <details>
+            <summary>Welche Datenformate tauscht der Navigator mit TIA Portal oder ETS aus?</summary>
+            <p>Schematico exportiert und importiert AutomationML, KNX Gruppenadress-XML (ETS), tabellarische Bearbeitungs-CSV-Dateien (mit Prüfsumme) sowie druckfertige PDF-Übersichten.</p>
+          </details>
+        </div>
+
+        <div class="related-strip" style="margin-top:28px">
+          <a class="topic-pill" href="./stromlaufplan-software.html">Stromlaufplan-Software →</a>
+          <a class="topic-pill" href="./installationsplan-grundriss.html">Gebäudeinstallation (KNX) →</a>
+          <a class="topic-pill" href="./schaltschrankbau-2d.html">2D-Schaltschrankaufbau →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="seo-footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Schematico • Open-Source Elektro-CAD (MIT-Lizenz)</span>
+      <div class="nav-links">
+        <a href="./landing-de.html">Übersicht</a>
+        <a href="./datenschutz-kontakt.html">Datenschutz, Lizenz &amp; Kontakt</a>
+        <a href="./landing.html" hreflang="en">English</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
