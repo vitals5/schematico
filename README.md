@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vitals5.github.io/schematico/">
+  <a href="https://schematico.vs-net.uk/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="public/branding/schematico-banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="public/branding/schematico-banner-light.png">
@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/vitals5/schematico/releases/latest"><img src="https://img.shields.io/github/v/release/vitals5/schematico?color=3182ce&label=Release&logo=github" alt="Release Version"></a>
-  <a href="https://vitals5.github.io/schematico/"><img src="https://img.shields.io/badge/Web%20App-Live%20Demo-68d391?logo=googlechrome&logoColor=white" alt="Live Web App"></a>
+  <a href="https://schematico.vs-net.uk/"><img src="https://img.shields.io/badge/Web%20App-Live%20Demo-68d391?logo=googlechrome&logoColor=white" alt="Live Web App"></a>
   <a href="https://github.com/vitals5/schematico/actions/workflows/build-windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/vitals5/schematico/build-windows.yml?branch=main&label=Windows%20Build&logo=windows" alt="Windows Build Status"></a>
   <a href="https://github.com/vitals5/schematico/actions/workflows/build-linux.yml"><img src="https://img.shields.io/github/actions/workflow/status/vitals5/schematico/build-linux.yml?branch=main&label=Linux%20Build&logo=linux" alt="Linux Build Status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
@@ -22,11 +22,11 @@
 </p>
 
 <p align="center">
-  <a href="https://vitals5.github.io/schematico/"><strong>🚀 Launch Web App</strong></a> •
+  <a href="https://schematico.vs-net.uk/"><strong>🚀 Launch Web App</strong></a> •
   <a href="https://github.com/vitals5/schematico/releases/latest"><strong>💾 Windows Download (.exe)</strong></a> •
   <a href="https://github.com/vitals5/schematico/releases/latest"><strong>🐧 Linux Download (.AppImage / .deb)</strong></a> •
-  <a href="https://vitals5.github.io/schematico/landing.html"><strong>🌐 Landing Page (EN)</strong></a> •
-  <a href="https://vitals5.github.io/schematico/landing-de.html"><strong>🇩🇪 Übersicht (DE)</strong></a> •
+  <a href="https://schematico.vs-net.uk/landing.html"><strong>🌐 Landing Page (EN)</strong></a> •
+  <a href="https://schematico.vs-net.uk/landing-de.html"><strong>🇩🇪 Übersicht (DE)</strong></a> •
   <a href="#highlights--features"><strong>✨ Feature Overview</strong></a>
 </p>
 

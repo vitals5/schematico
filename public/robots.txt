@@ -3,4 +3,4 @@ Allow: /
 Disallow: /cad-converter/
 Disallow: /catalog-submit.html
 
-Sitemap: https://vitals5.github.io/schematico/sitemap.xml
+Sitemap: https://schematico.vs-net.uk/sitemap.xml

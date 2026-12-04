@@ -13,7 +13,7 @@ export class MobileConnectDialog {
     const currentPort = window.location.port ? `:${window.location.port}` : '';
     const currentProtocol = window.location.protocol || 'http:';
     const localUrl = `${currentProtocol}//${currentHost}${currentPort}/`;
-    const githubPagesUrl = 'https://vitals5.github.io/schematico/';
+    const githubPagesUrl = 'https://schematico.vs-net.uk/';
 
     // Target URL for mobile testing
     const targetUrl = (window.location.hostname && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1')
